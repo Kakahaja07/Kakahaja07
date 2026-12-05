@@ -26,10 +26,10 @@ CONFIG = {
         "I'm Prashant Sharma, an AI automation engineer, full-stack developer and open-source "
         "maintainer from India. I build open-source SDKs and APIs with Next.js and TypeScript at "
         "[[Xtream Ventures]], and I care a lot about technical SEO and developer experience.",
-        "Right now I'm shipping [[FMUI]], a React component library for Next.js built on Tailwind CSS "
-        "and shadcn/ui, and [[World Kit]], a TypeScript toolkit for countries, currencies and timezones. "
-        "I also maintain [[DamAPI]] for lake and dam water levels, with government data SDKs for NOAA, "
-        "NASA, USGS, FEMA and the Census Bureau in progress.",
+        "Right now I'm shipping [[fmicon]], a free open-source icon library — 1,021 icons in 9 styles "
+        "for React, Vue, Svelte, React Native and plain SVG — and [[World Kit]], a TypeScript toolkit "
+        "for countries, currencies and timezones. I also maintain [[FMUI]], a React component library "
+        "for Next.js, and [[DamAPI]] for lake and dam water levels.",
         "Goals for 2026: publish 25+ npm packages, cross 1M npm downloads and ship 10+ production APIs.",
     ],
     "achievements": [{"name": "Pair Extraordinaire", "tier": "x2"}],
@@ -43,6 +43,7 @@ CONFIG = {
     # Pill buttons under the cards: (file key, icon, label)
     "buttons": [
         ("site", "globe", "hiprashant.com"),
+        ("fmicon", "link", "fmicon.dev"),
         ("fmui", "link", "fmui.dev"),
         ("worldkit", "link", "worldkit.in"),
         ("x", "x", "@Prsnt50"),
@@ -50,9 +51,9 @@ CONFIG = {
     ],
     # Three short blocks under the calendar: (title, text). About 90 characters each fits three lines.
     "pillars": [
+        ("Open source", "Maintaining fmicon, World Kit and DamAPI in the open, and contributing fixes upstream."),
+        ("Developer tools", "SDKs, APIs and docs that save developers time: typed, tree-shakable, easy to install."),
         ("SEO", "Technical SEO for developer tools: fast Next.js pages, clean structure and docs that rank."),
-        ("Indie developer", "Independent builder of open-source SDKs and APIs. Small tools that save developers time."),
-        ("Build in public", "Sharing progress, wins and lessons as I go. Follow along on X at @Prsnt50."),
     ],
     "repo_count": 2,          # how many latest public repos to show
     "skip_repos": ["Kakahaja07"],
