@@ -24,13 +24,13 @@ CONFIG = {
     # Paragraphs for the README card. Wrap a phrase in [[...]] to underline it.
     "about": [
         "I'm Prashant Sharma, an AI automation engineer, full-stack developer and open-source "
-        "maintainer from India. I build open-source SDKs and APIs with Next.js and TypeScript at "
-        "[[Xtream Ventures]], and I care a lot about technical SEO and developer experience.",
-        "Right now I'm shipping [[fmicon]], a free open-source icon library — 1,021 icons in 9 styles "
-        "for React, Vue, Svelte, React Native and plain SVG — and [[World Kit]], a TypeScript toolkit "
-        "for countries, currencies and timezones. I also maintain [[FMUI]], a React component library "
-        "for Next.js, and [[DamAPI]] for lake and dam water levels.",
-        "Goals for 2026: publish 25+ npm packages, cross 1M npm downloads and ship 10+ production APIs.",
+        "maintainer from India. I build SDKs, APIs and developer tools with Next.js and TypeScript at "
+        "[[Xtream Ventures]], with a focus on technical SEO and developer experience.",
+        "I maintain [[fmicon]], a free icon library with 1,021 icons in 9 styles, and [[FMUI]], a React "
+        "component library with 70 components for Next.js. I also maintain [[World Kit]] and [[DamAPI]], "
+        "and contribute fixes upstream to projects like Resend, Hono and XState. fmicon has also merged "
+        "its first external contribution.",
+        "Goals for 2026: grow fmicon and FMUI, contribute upstream regularly, and ship useful SDKs and APIs.",
     ],
     "achievements": [{"name": "Pair Extraordinaire", "tier": "x2"}],
     "links": [
@@ -51,7 +51,7 @@ CONFIG = {
     ],
     # Three short blocks under the calendar: (title, text). About 90 characters each fits three lines.
     "pillars": [
-        ("Open source", "Maintaining fmicon, World Kit and DamAPI in the open, and contributing fixes upstream."),
+        ("Open source", "Maintaining fmicon, FMUI, World Kit and DamAPI, and contributing fixes upstream."),
         ("Developer tools", "SDKs, APIs and docs that save developers time: typed, tree-shakable, easy to install."),
         ("SEO", "Technical SEO for developer tools: fast Next.js pages, clean structure and docs that rank."),
     ],
@@ -322,7 +322,7 @@ def build_activity(d):
                 b.append(text(f"{gx+col*step:.2f}", gy - 10, MONTHS[day.month - 1], 10.5, C["mute2"]))
             last_m = day.month
     ly = gy + 7 * step + 24
-    b.append(text(X + 24, ly, e(f"{start.day} {MONTHS[start.month-1]} {start.year} – {end.day} {MONTHS[end.month-1]} {end.year}"), 11, C["faint"]))
+    b.append(text(X + 24, ly, e(f"{start.day} {MONTHS[start.month-1]} {start.year} to {end.day} {MONTHS[end.month-1]} {end.year}"), 11, C["faint"]))
     lx = W - 24 - (5 * 13) - 30
     b.append(text(lx - 6, ly, "Less", 11, C["faint"], anchor="end"))
     for i in range(5):
@@ -359,7 +359,8 @@ def repo_card(r, x, y, w, h):
     pw = tw("Public", 10.5, "uncut", 500) + 18
     b.append(f'<rect x="{px:.1f}" y="{y+21.5}" width="{pw:.1f}" height="17" rx="8.5" fill="none" stroke="{C["pill_line"]}"/>')
     b.append(text(f"{px+pw/2:.1f}", y + 34, "Public", 10.5, C["pill_fg"], 500, anchor="middle"))
-    b.append(html_block(x + 16, y + 48, w - 32, 44, e(r.get("description") or "No description yet."),
+    description = (r.get("description") or "No description yet.").replace(" — ", ": ").replace(" – ", " to ")
+    b.append(html_block(x + 16, y + 48, w - 32, 44, e(description),
                         f"font-family:{SANS};font-size:12.5px;line-height:1.5;color:{C['muted']};"
                         "display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden"))
     home = (r.get("homepage") or "").strip()
