@@ -8,6 +8,18 @@
  },
  "repos": [
   {
+   "name": "Kakahaja07",
+   "description": null,
+   "language": "Python",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "pushed_at": "2026-12-05T08:00:33Z",
+   "homepage": null,
+   "fork": false,
+   "archived": false,
+   "private": false
+  },
+  {
    "name": "fmui",
    "description": "FMUI \u2014 A modern, open-source React UI component library. Beautiful, customizable, copy-paste components built with Tailwind CSS and shadcn/ui for Next.js projects. Free for everyone.",
    "language": "TypeScript",
@@ -76,18 +88,6 @@
    "pushed_at": "2026-12-05T06:49:36Z",
    "homepage": "",
    "fork": true,
-   "archived": false,
-   "private": false
-  },
-  {
-   "name": "Kakahaja07",
-   "description": null,
-   "language": "Python",
-   "stargazers_count": 1,
-   "forks_count": 0,
-   "pushed_at": "2026-12-05T06:11:55Z",
-   "homepage": null,
-   "fork": false,
    "archived": false,
    "private": false
   },
@@ -249,7 +249,7 @@
   }
  ],
  "contributions": {
-  "total": 2926,
+  "total": 2928,
   "start": "2025-11-30",
   "counts": [
    6,
@@ -622,7 +622,7 @@
    3,
    1,
    2,
-   26
+   28
   ],
   "levels": [
    1,
