@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-      <img src="./assets/hero-light.svg" width="100%" alt="Prashant Sharma — AI automation engineer, full-stack developer and open-source maintainer from India. Building fmicon, World Kit, FMUI and DamAPI.">
+      <img src="./assets/hero-light.svg" width="100%" alt="Prashant Sharma, AI automation engineer, full-stack developer and open-source maintainer from India. Building fmicon, FMUI, World Kit and DamAPI.">
     </picture>
 </p>
 
@@ -62,16 +62,18 @@
 
 ## What I'm building
 
-I'm Prashant Sharma, a full-stack developer and open-source maintainer from India. I build developer tools with TypeScript and Next.js — SDKs, APIs and design systems — and I care about technical SEO and developer experience.
+I'm Prashant Sharma, a full-stack developer and open-source maintainer from India. I build developer tools with TypeScript and Next.js, including SDKs, APIs and design systems, and I care about technical SEO and developer experience.
 
-- **[fmicon](https://github.com/Kakahaja07/fmicon)** — free, open-source icon library: 1,021 icons in 9 styles for React, Vue, Svelte, React Native and plain SVG. [fmicon.dev](https://fmicon.dev)
-- **[World Kit](https://github.com/Kakahaja07/world-kit)** — TypeScript toolkit for global data: countries, states, cities, currencies, languages, timezones and phone codes. [worldkit.in](https://worldkit.in)
-- **[DamAPI](https://github.com/Kakahaja07/damapi)** — lake and dam water-level data, tracked over time and exported in multiple formats.
-- **[FMUI](https://fmui.dev)** — React component library for Next.js, built on Tailwind CSS and shadcn/ui.
+- **[fmicon](https://github.com/Kakahaja07/fmicon)**: free, open-source icon library with 1,021 icons in 9 styles for React, Vue, Svelte, React Native and plain SVG. [fmicon.dev](https://fmicon.dev)
+- **[FMUI](https://github.com/Kakahaja07/fmui)**: React component library for Next.js with 70 components, including 66 available and 4 in preview. Built with Tailwind CSS. [fmui.dev](https://fmui.dev)
+- **[World Kit](https://github.com/Kakahaja07/world-kit)**: TypeScript toolkit for global data, including countries, states, cities, currencies, languages, timezones and phone codes. [worldkit.in](https://worldkit.in)
+- **[DamAPI](https://github.com/Kakahaja07/damapi)**: lake and dam water-level data, tracked over time and exported in multiple formats.
 
 ## Open source
 
-I maintain my projects in the open and contribute fixes upstream. Issues and pull requests are welcome on all of the repos above — fmicon has [good first issues](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) if you'd like to start there.
+I maintain my projects in the open and contribute fixes upstream. I currently have pull requests in review with Resend, ReadMe, Hono and XState. fmicon also merged its first external contribution in December 2026.
+
+Issues and pull requests are welcome. Start with [fmicon good first issues](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) or [FMUI good first issues](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue).
 
 **Stack:** TypeScript, Next.js, React, Node.js, Tailwind CSS, technical SEO
 
