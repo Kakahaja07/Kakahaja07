@@ -1,6 +1,6 @@
 {
  "profile": {
-  "public_repos": 35,
+  "public_repos": 45,
   "followers": 2,
   "company": "Xtream Ventures",
   "blog": "https://hiprashant.com/",
@@ -8,14 +8,194 @@
  },
  "repos": [
   {
+   "name": "damapi",
+   "description": "Scrapes real-time lake level data Maintains historical records for each lake Tracks water level changes over time Provides statistical analysis Exports data in multiple formats",
+   "language": "JavaScript",
+   "stargazers_count": 6,
+   "forks_count": 1,
+   "pushed_at": "2026-12-08T09:37:43Z",
+   "homepage": "",
+   "fork": false,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "slate",
+   "description": "A completely customizable framework for building rich text editors. (Currently in beta.)",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-08T09:14:17Z",
+   "homepage": "http://slatejs.org",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "fmicon",
+   "description": "Free, open-source icon library: 1,021 icons in 9 styles (linear, outline, bold, bulk, twotone, broken, glass, duotone, color). Copy SVG or PNG at fmicon.dev, or install for React, React Native, Vue, Svelte or plain SVG. MIT licensed. Contributions welcome!",
+   "language": "HTML",
+   "stargazers_count": 3,
+   "forks_count": 3,
+   "pushed_at": "2026-12-08T09:12:46Z",
+   "homepage": "https://fmicon.dev",
+   "fork": false,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "mcp",
+   "description": "Connect Supabase to your AI assistants",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-08T08:37:13Z",
+   "homepage": "https://supabase.com/mcp",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "huggingface.js",
+   "description": "Use Hugging Face with JavaScript",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-08T08:33:19Z",
+   "homepage": "https://hf.co/docs/huggingface.js",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "nuqs",
+   "description": "Type-safe search params state manager for React frameworks - Like useState, but stored in the URL query string.",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-08T06:45:00Z",
+   "homepage": "https://nuqs.dev",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "mantine-datatable",
+   "description": "The table component for your Mantine data-rich applications, supporting asynchronous data loading, column sorting, custom cell data rendering, context menus, nesting, Gmail-style batch row selection, dark theme, and more.",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-08T06:34:18Z",
+   "homepage": "https://icflorescu.github.io/mantine-datatable/",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "oas",
+   "description": "Comprehensive tooling for working with OpenAPI definitions.",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T18:28:57Z",
+   "homepage": "",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "sidequest",
+   "description": "Redis-free background jobs for Node.js. Persist jobs in your existing Postgres, MySQL, SQLite, or MongoDB. A distributed, durable BullMQ alternative with a built-in dashboard.",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T12:50:08Z",
+   "homepage": "https://sidequestjs.com",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "failproofai",
+   "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T12:22:28Z",
+   "homepage": "https://befailproof.ai",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "arktype",
+   "description": "TypeScript's smallest, fastest validator. One prompt away.",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T11:22:50Z",
+   "homepage": "https://arktype.io/",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "swiper",
+   "description": "Most modern mobile touch slider with hardware accelerated transitions",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T10:53:30Z",
+   "homepage": "https://swiperjs.com",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "xyflow",
+   "description": "React Flow |\u00a0Svelte Flow |\u00a0Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and infinitely customizable.",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T10:47:55Z",
+   "homepage": "https://xyflow.com",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "react-admin",
+   "description": "A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design",
+   "language": null,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T10:42:44Z",
+   "homepage": "http://marmelab.com/react-admin",
+   "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
    "name": "BlockNote",
    "description": "A React Rich Text Editor that's block-based (Notion style) and extensible. Built on top of Prosemirror and Tiptap.",
    "language": null,
    "stargazers_count": 0,
    "forks_count": 0,
-   "pushed_at": "2026-12-07T07:16:43Z",
+   "pushed_at": "2026-12-07T08:37:34Z",
    "homepage": "https://www.blocknotejs.org/",
    "fork": true,
+   "archived": false,
+   "private": false
+  },
+  {
+   "name": "Kakahaja07",
+   "description": null,
+   "language": "Python",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "pushed_at": "2026-12-07T08:30:54Z",
+   "homepage": null,
+   "fork": false,
    "archived": false,
    "private": false
   },
@@ -44,18 +224,6 @@
    "private": false
   },
   {
-   "name": "damapi",
-   "description": "Scrapes real-time lake level data Maintains historical records for each lake Tracks water level changes over time Provides statistical analysis Exports data in multiple formats",
-   "language": "JavaScript",
-   "stargazers_count": 6,
-   "forks_count": 1,
-   "pushed_at": "2026-12-07T05:56:05Z",
-   "homepage": "",
-   "fork": false,
-   "archived": false,
-   "private": false
-  },
-  {
    "name": "awesome-remote-mcp-servers",
    "description": "A collection of remote MCP servers.",
    "language": null,
@@ -64,18 +232,6 @@
    "pushed_at": "2026-12-06T10:04:55Z",
    "homepage": "https://glama.ai/mcp/connectors",
    "fork": true,
-   "archived": false,
-   "private": false
-  },
-  {
-   "name": "fmicon",
-   "description": "Free, open-source icon library: 1,021 icons in 9 styles (linear, outline, bold, bulk, twotone, broken, glass, duotone, color). Copy SVG or PNG at fmicon.dev, or install for React, React Native, Vue, Svelte or plain SVG. MIT licensed. Contributions welcome!",
-   "language": "HTML",
-   "stargazers_count": 3,
-   "forks_count": 3,
-   "pushed_at": "2026-12-06T09:59:50Z",
-   "homepage": "https://fmicon.dev",
-   "fork": false,
    "archived": false,
    "private": false
   },
@@ -112,18 +268,6 @@
    "pushed_at": "2026-12-06T08:06:38Z",
    "homepage": "",
    "fork": true,
-   "archived": false,
-   "private": false
-  },
-  {
-   "name": "Kakahaja07",
-   "description": null,
-   "language": "Python",
-   "stargazers_count": 1,
-   "forks_count": 0,
-   "pushed_at": "2026-12-06T07:46:26Z",
-   "homepage": null,
-   "fork": false,
    "archived": false,
    "private": false
   },
@@ -200,18 +344,6 @@
    "private": false
   },
   {
-   "name": "react-admin",
-   "description": "A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design",
-   "language": null,
-   "stargazers_count": 0,
-   "forks_count": 0,
-   "pushed_at": "2026-12-05T09:11:37Z",
-   "homepage": "http://marmelab.com/react-admin",
-   "fork": true,
-   "archived": false,
-   "private": false
-  },
-  {
    "name": "twenty",
    "description": "The open alternative to Salesforce, designed for AI.",
    "language": null,
@@ -255,18 +387,6 @@
    "forks_count": 0,
    "pushed_at": "2026-12-05T07:11:08Z",
    "homepage": "https://hono.dev",
-   "fork": true,
-   "archived": false,
-   "private": false
-  },
-  {
-   "name": "oas",
-   "description": "Comprehensive tooling for working with OpenAPI definitions.",
-   "language": null,
-   "stargazers_count": 0,
-   "forks_count": 0,
-   "pushed_at": "2026-12-05T06:55:56Z",
-   "homepage": "",
    "fork": true,
    "archived": false,
    "private": false
@@ -429,7 +549,7 @@
   }
  ],
  "contributions": {
-  "total": 2928,
+  "total": 2955,
   "start": "2025-12-07",
   "counts": [
    6,
@@ -797,7 +917,8 @@
    2,
    41,
    30,
-   7
+   19,
+   15
   ],
   "levels": [
    1,
@@ -1165,7 +1286,8 @@
    1,
    4,
    3,
-   1
+   2,
+   2
   ]
  }
 }
