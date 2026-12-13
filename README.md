@@ -6,7 +6,7 @@ I have worked in SEO, local SEO, website design and UI/UX since 2016. I help bus
 
 - Portfolio: [hiprashant.com](https://hiprashant.com)
 - LinkedIn: [linkedin.com/in/prsntseo](https://www.linkedin.com/in/prsntseo)
-- X: [@Prsnt50](https://x.com/Prsnt50)
+- X: [@prashantships](https://x.com/prashantships)
 
 ## What I am building
 
