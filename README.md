@@ -1,82 +1,43 @@
-<p align="center">
-  <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-      <img src="./assets/hero-light.svg" width="100%" alt="Prashant Sharma, AI automation engineer, full-stack developer and open-source maintainer from India. Building fmicon, FMUI, World Kit and DamAPI.">
-    </picture>
-</p>
+# Prashant Sharma
 
-<p align="center">
-  <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-      <img src="./assets/activity-light.svg" width="100%" alt="Achievements and contribution calendar for the last year">
-    </picture>
-</p>
+**SEO and Local SEO Consultant, Website Designer, and Open Source Maintainer** from India.
 
-<p align="center">
-  <a href="https://github.com/Kakahaja07?tab=repositories&sort=updated">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-dark.svg">
-      <img src="./assets/repos-light.svg" width="100%" alt="Latest public repositories and links">
-    </picture>
-  </a>
-</p>
+I have worked in SEO, local SEO, website design and UI/UX since 2016. I help businesses get found on Google and turn that traffic into enquiries with fast, well structured websites. Alongside client work, I build and maintain open source developer tools with TypeScript and Next.js.
 
-<p align="center">
-  <a href="https://hiprashant.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg">
-      <img src="./assets/btn-site-light.svg" height="34" alt="hiprashant.com">
-    </picture>
-  </a>
-  <a href="https://fmicon.dev/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-fmicon-dark.svg">
-      <img src="./assets/btn-fmicon-light.svg" height="34" alt="fmicon.dev">
-    </picture>
-  </a>
-  <a href="https://fmui.dev/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-fmui-dark.svg">
-      <img src="./assets/btn-fmui-light.svg" height="34" alt="fmui.dev">
-    </picture>
-  </a>
-  <a href="https://worldkit.in">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-worldkit-dark.svg">
-      <img src="./assets/btn-worldkit-light.svg" height="34" alt="worldkit.in">
-    </picture>
-  </a>
-  <a href="https://x.com/Prsnt50">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg">
-      <img src="./assets/btn-x-light.svg" height="34" alt="X @Prsnt50">
-    </picture>
-  </a>
-  <a href="https://www.linkedin.com/in/prsntseo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg">
-      <img src="./assets/btn-linkedin-light.svg" height="34" alt="LinkedIn">
-    </picture>
-  </a>
-</p>
+- Portfolio: [hiprashant.com](https://hiprashant.com)
+- LinkedIn: [linkedin.com/in/prsntseo](https://www.linkedin.com/in/prsntseo)
+- X: [@Prsnt50](https://x.com/Prsnt50)
 
-## What I'm building
+## What I am building
 
-I'm Prashant Sharma, a full-stack developer and open-source maintainer from India. I build developer tools with TypeScript and Next.js, including SDKs, APIs and design systems, and I care about technical SEO and developer experience.
+| Project | What it is |
+| --- | --- |
+| [fmicon](https://github.com/Kakahaja07/fmicon) | Free, open source icon library with 1,021 icons in 9 styles and 39 payment logos. Packages for React, Vue, Svelte, React Native, plain SVG and core, plus a hosted MCP server so coding agents can search and use icons directly. [fmicon.dev](https://fmicon.dev) |
+| [WorldKit](https://github.com/Kakahaja07/world-kit) | Typed TypeScript toolkit for global data: countries, states, cities, currencies, languages, timezones, phone codes and postal formats, with React bindings and a CLI. [worldkit.in](https://worldkit.in) |
+| [FMUI](https://github.com/Kakahaja07/fmui) | React component library for Next.js with 70 components, built with Tailwind CSS. [fmui.dev](https://fmui.dev) |
+| [DamAPI](https://github.com/Kakahaja07/damapi) | Lake and dam water level data, tracked over time and exported in multiple formats. |
 
-- **[fmicon](https://github.com/Kakahaja07/fmicon)**: free, open-source icon library with 1,021 icons in 9 styles for React, Vue, Svelte, React Native and plain SVG. [fmicon.dev](https://fmicon.dev)
-- **[FMUI](https://github.com/Kakahaja07/fmui)**: React component library for Next.js with 70 components, including 66 available and 4 in preview. Built with Tailwind CSS. [fmui.dev](https://fmui.dev)
-- **[World Kit](https://github.com/Kakahaja07/world-kit)**: TypeScript toolkit for global data, including countries, states, cities, currencies, languages, timezones and phone codes. [worldkit.in](https://worldkit.in)
-- **[DamAPI](https://github.com/Kakahaja07/damapi)**: lake and dam water-level data, tracked over time and exported in multiple formats.
+## Open source contributions
 
-## Open source
+I contribute fixes upstream to projects I use. So far, 10 of my pull requests have been merged into repositories I do not own, including:
 
-I maintain my projects in the open and contribute fixes upstream. I currently have pull requests in review with Resend, ReadMe, Hono and XState. fmicon also merged its first external contribution in December 2026.
+- [XState](https://github.com/statelyai/xstate/pull/6014): fixed a `__proto__` child actor disappearing from persisted snapshots
+- [Orval](https://github.com/orval-labs/orval/pull/4700) and [#4723](https://github.com/orval-labs/orval/pull/4723): added a `failOnWarnings` config option, and fixed trailing acronym handling in generated names so `UserDTO` no longer becomes `user-dt-o`
+- [React Day Picker](https://github.com/gpbl/react-day-picker/pull/3045): fixed Hebrew calendar month boundaries
+- [Lingui](https://github.com/lingui/js-lingui/pull/2803): stopped escape sequences in interpolated values, such as Windows paths, from being mangled
+- [Mantine DataTable](https://github.com/icflorescu/mantine-datatable/pull/880): made long tables paginate fully when printing
+- [DBHub](https://github.com/bytebase/dbhub/pull/577): fixed `search_objects` reporting `truncated: true` when matches exactly equalled the limit
+- [ReadMe OAS](https://github.com/readmeio/oas/pull/1274): added a custom operation ID generator option
+- [Kana Dojo](https://github.com/lingdojo/kana-dojo): two merged content contributions
 
-Issues and pull requests are welcome. Start with [fmicon good first issues](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) or [FMUI good first issues](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue).
+I also maintain my own projects in the open, review and merge external contributions, and keep good first issues ready for new contributors on [fmicon](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) and [FMUI](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue).
 
-**Stack:** TypeScript, Next.js, React, Node.js, Tailwind CSS, technical SEO
+## Skills
 
-**Find me:** [hiprashant.com](https://hiprashant.com) · [LinkedIn](https://www.linkedin.com/in/prsntseo) · [X @Prsnt50](https://x.com/Prsnt50)
+**Development:** TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, REST APIs, SDK design, npm package publishing, MCP servers for AI coding agents
 
-<!-- Cards are generated by scripts/build_profile.py and refreshed daily by .github/workflows/profile.yml -->
+**SEO and design:** Technical SEO, local SEO, Google Business Profile optimisation, website design, UI/UX, Core Web Vitals, structured data, content structure that ranks
+
+## Work with me
+
+I am open to full time roles and client projects in SEO, local SEO, website design and front end development. The best way to reach me is through [hiprashant.com](https://hiprashant.com) or [LinkedIn](https://www.linkedin.com/in/prsntseo).
