@@ -32,10 +32,6 @@ I contribute fixes upstream to projects I use. So far, 10 of my pull requests ha
 
 I also maintain my own projects in the open, review and merge external contributions, and keep good first issues ready for new contributors on [fmicon](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) and [FMUI](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue).
 
-## Top languages
-
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kakahaja07&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
-
 ## Skills
 
 **Development:** TypeScript, JavaScript, React, Next.js, Node.js, Tailwind CSS, REST APIs, SDK design, npm package publishing, MCP servers for AI coding agents
