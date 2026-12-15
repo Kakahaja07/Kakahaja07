@@ -19,7 +19,7 @@ I have worked in SEO, local SEO, website design and UI/UX since 2016. I help bus
 
 ## Open source contributions
 
-I contribute fixes upstream to projects I use. So far, 12 of my pull requests have been merged into repositories I do not own, including:
+I contribute fixes upstream to projects I use. So far, 14 of my pull requests have been merged into repositories I do not own, including:
 
 - [XState](https://github.com/statelyai/xstate/pull/6014): fixed a `__proto__` child actor disappearing from persisted snapshots
 - [Orval](https://github.com/orval-labs/orval/pull/4700) and [#4723](https://github.com/orval-labs/orval/pull/4723): added a `failOnWarnings` config option, and fixed trailing acronym handling in generated names so `UserDTO` no longer becomes `user-dt-o`
@@ -31,6 +31,8 @@ I contribute fixes upstream to projects I use. So far, 12 of my pull requests ha
 - [Kana Dojo](https://github.com/lingdojo/kana-dojo): two merged content contributions
 - [Dokploy/dokploy #6230](https://github.com/Dokploy/dokploy/pull/6230): fixed duplicate Authorization header on Git LFS downloads
 - [uiwjs/react-color #210](https://github.com/uiwjs/react-color/pull/210): made Saturation, Hue and Alpha respect the `tabIndex` prop
+- [marmelab/react-admin #11507](https://github.com/marmelab/react-admin/pull/11507): added `index` to the `FormDataConsumer` render prop inside `ArrayInput`
+- [kuu/hls-parser #181](https://github.com/kuu/hls-parser/pull/181): fixed `EXT-X-PART` `BYTERANGE` without an offset and quoted it in stringify output
 
 I also maintain my own projects in the open, review and merge external contributions, and keep good first issues ready for new contributors on [fmicon](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) and [FMUI](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue).
 
