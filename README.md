@@ -12,14 +12,14 @@ I have worked in SEO, local SEO, website design and UI/UX since 2016. I help bus
 
 | Project | What it is |
 | --- | --- |
-| [fmicon](https://github.com/Kakahaja07/fmicon) | Free, open source icon library with 1,021 icons in 9 styles and 39 payment logos. Packages for React, Vue, Svelte, React Native, plain SVG and core, plus a hosted MCP server so coding agents can search and use icons directly. [fmicon.dev](https://fmicon.dev) |
+| [fmicon](https://github.com/Kakahaja07/fmicon) | Free, open source icon library with 1,021 icons in 9 styles and 39 payment logos. Packages for React, Vue, Svelte, React Native, plain SVG and core, plus a hosted MCP server so coding agents can search and use icons directly. Built with 11 contributors. [fmicon.dev](https://fmicon.dev) |
 | [WorldKit](https://github.com/Kakahaja07/world-kit) | Typed TypeScript toolkit for global data: countries, states, cities, currencies, languages, timezones, phone codes and postal formats, with React bindings and a CLI. [worldkit.in](https://worldkit.in) |
 | [FMUI](https://github.com/Kakahaja07/fmui) | React component library for Next.js with 70 components, built with Tailwind CSS. [fmui.dev](https://fmui.dev) |
 | [DamAPI](https://github.com/Kakahaja07/damapi) | Lake and dam water level data, tracked over time and exported in multiple formats. |
 
 ## Open source contributions
 
-I contribute fixes upstream to projects I use. So far, 20 of my pull requests have been merged into repositories I do not own, including:
+I contribute fixes upstream to projects I use. So far, 24 of my pull requests have been merged into repositories I do not own, including:
 
 - [XState](https://github.com/statelyai/xstate/pull/6014): fixed a `__proto__` child actor disappearing from persisted snapshots
 - [Orval](https://github.com/orval-labs/orval/pull/4700) and [#4723](https://github.com/orval-labs/orval/pull/4723): added a `failOnWarnings` config option, and fixed trailing acronym handling in generated names so `UserDTO` no longer becomes `user-dt-o`
