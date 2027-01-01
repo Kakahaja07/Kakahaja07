@@ -12,14 +12,14 @@ I have worked in SEO, local SEO, website design and UI/UX since 2016. I help bus
 
 | Project | What it is |
 | --- | --- |
-| [fmicon](https://github.com/Kakahaja07/fmicon) | Free, open source icon library with 1,021 icons in 9 styles and 39 payment logos. Packages for React, Vue, Svelte, React Native, plain SVG and core, plus a hosted MCP server so coding agents can search and use icons directly. Built with 11 contributors. [fmicon.dev](https://fmicon.dev) |
+| [fmicon](https://github.com/Kakahaja07/fmicon) | Free, open source icon library with 1,021 icons in 9 styles and 39 payment logos. Packages for React, Vue, Svelte, React Native, plain SVG and core, plus a hosted MCP server so coding agents can search and use icons directly. Built with 15 external contributors; 18 GitHub stars. [fmicon.dev](https://fmicon.dev) |
 | [WorldKit](https://github.com/Kakahaja07/world-kit) | Typed TypeScript toolkit for global data: countries, states, cities, currencies, languages, timezones, phone codes and postal formats, with React bindings and a CLI. [worldkit.in](https://worldkit.in) |
 | [FMUI](https://github.com/Kakahaja07/fmui) | React component library for Next.js with 70 components, built with Tailwind CSS. [fmui.dev](https://fmui.dev) |
 | [DamAPI](https://github.com/Kakahaja07/damapi) | Lake and dam water level data, tracked over time and exported in multiple formats. |
 
 ## Open source contributions
 
-I contribute fixes upstream to projects I use. So far, 24 of my pull requests have been merged into repositories I do not own, including:
+I contribute fixes upstream to projects I use. So far, 27 of my pull requests have been merged into repositories I do not own, including:
 
 - [XState](https://github.com/statelyai/xstate/pull/6014): fixed a `__proto__` child actor disappearing from persisted snapshots
 - [Orval](https://github.com/orval-labs/orval/pull/4700) and [#4723](https://github.com/orval-labs/orval/pull/4723): added a `failOnWarnings` config option, and fixed trailing acronym handling in generated names so `UserDTO` no longer becomes `user-dt-o`
@@ -39,6 +39,10 @@ I contribute fixes upstream to projects I use. So far, 24 of my pull requests ha
 - [orval-labs/orval #4784](https://github.com/orval-labs/orval/pull/4784): fixed custom types not being imported in a single schemas file
 - [ianstormtaylor/slate #6398](https://github.com/ianstormtaylor/slate/pull/6398): aligned the `withReact` generic bound with `withHistory` by using `Editor` instead of `BaseEditor`
 - [edmundhung/conform #1475](https://github.com/edmundhung/conform/pull/1475): made malformed intent and state throw a `ParseError`
+
+- [Dokploy/dokploy #6477](https://github.com/Dokploy/dokploy/pull/6477): skipped the profile update when only the password changes
+- [kuu/hls-parser #196](https://github.com/kuu/hls-parser/pull/196): made optional playlist properties optional in the types
+- [orval-labs/orval #5141](https://github.com/orval-labs/orval/pull/5141): stopped importing names that appear only in a URL or a comment
 
 I also maintain my own projects in the open, review and merge external contributions, and keep good first issues ready for new contributors on [fmicon](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) and [FMUI](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue).
 
