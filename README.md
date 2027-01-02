@@ -19,7 +19,7 @@ I have worked in SEO, local SEO, website design and UI/UX since 2016. I help bus
 
 ## Open source contributions
 
-I contribute fixes upstream to projects I use. So far, 28 of my pull requests have been merged into repositories I do not own, including:
+I contribute fixes upstream to projects I use. So far, 29 of my pull requests have been merged into repositories I do not own, including:
 
 | Project | Contribution |
 | --- | --- |
@@ -38,7 +38,7 @@ I contribute fixes upstream to projects I use. So far, 28 of my pull requests ha
 | cherry-studio | [#27947](https://github.com/CherryHQ/cherry-studio/pull/27947) kept the Ink color swatch visible in dark theme |
 | slate | [#6398](https://github.com/ianstormtaylor/slate/pull/6398) aligned the `withReact` generic bound with `withHistory` (`Editor` vs `BaseEditor`) |
 | conform | [#1475](https://github.com/edmundhung/conform/pull/1475) made malformed intent and state throw `ParseError` |
-| Python PEPs | [#5278](https://github.com/python/peps/pull/5278) fixed a typo in PEP 840 |
+| Python PEPs | [#5278](https://github.com/python/peps/pull/5278) fixed a typo in PEP 840; [#5280](https://github.com/python/peps/pull/5280) fixed two typos in PEP 802 |
 
 I also maintain my own projects in the open, review and merge external contributions, and keep good first issues ready for new contributors on [fmicon](https://github.com/Kakahaja07/fmicon/labels/good%20first%20issue) and [FMUI](https://github.com/Kakahaja07/fmui/labels/good%20first%20issue), documentation and tests as part of every change.
 
